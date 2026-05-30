@@ -1,6 +1,6 @@
 # YouTalk — Фронтенд блога и страницы статьи
 
-Клиентская вёрстка двух страниц продукта [YouTalk]([https://www.figma.com/file/NsD6GG3ZWD29ZWzkCMUkjU/Youtalk---Blog?t=uSFxX1tmP6DXIxIn-1]) — онлайн-сервиса психотерапии.  
+Клиентская вёрстка двух страниц продукта [YouTalk](https://www.figma.com/file/NsD6GG3ZWD29ZWzkCMUkjU/Youtalk---Blog?t=uSFxX1tmP6DXIxIn-1) — онлайн-сервиса психотерапии.  
 Реализованы **страница блога** и **страница статьи** в строгом соответствии с макетами заказчика.
 
 ---
